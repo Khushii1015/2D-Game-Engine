@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Echo Weaver | 2D Game Engine Project</title>
+    <style>
+        :root {
+            --bg: #0c0c12;
+            --accent: #78dcb4; /* Based on your EXIT_COLOR */
+            --text: #e6e6fa;   /* Based on your PLAYER_COLOR */
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.6;
+            margin: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        .container { max-width: 800px; text-align: center; }
+        h1 { font-size: 3rem; color: var(--accent); margin-bottom: 10px; }
+        .tagline { font-style: italic; opacity: 0.8; margin-bottom: 30px; }
+        .download-btn {
+            background-color: var(--accent);
+            color: var(--bg);
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 8px;
+            font-size: 1.2rem;
+            transition: transform 0.2s;
+            display: inline-block;
+            margin: 20px 0;
+        }
+        .download-btn:hover { transform: scale(1.05); }
+        .instructions {
+            text-align: left;
+            background: rgba(255, 255, 255, 0.05);
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+        code { background: #1a1a2e; padding: 2px 6px; border-radius: 4px; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>E C H O   W E A V E R</h1>
+        <p class="tagline">Navigate the darkness. Use sound to see. Avoid what lurks in the shadows.</p>
+
+        <a href="https://github.com/Khushii1015/2D-Game-Engine/archive/refs/heads/main.zip" class="download-btn">
+            Download Game (.zip)
+        </a>
+
+        <div class="instructions">
+            <h2>How to Run</h2>
+            <ol>
+                <li>Download and extract the <strong>.zip</strong> file above.</li>
+                <li>Ensure you have <strong>Python 3</strong> installed on your device.</li>
+                <li>Install the required library by running: <br><code>pip install pygame</code></li>
+                <li>Run the game: <br><code>python Main.py</code></li>
+            </ol>
+
+            <h2>Controls</h2>
+            <ul>
+                <li><strong>Arrow Keys:</strong> Move your player</li>
+                <li><strong>Spacebar:</strong> Emit an Echo Pulse to reveal the map</li>
+                <li><strong>ESC:</strong> Pause the game</li>
+            </ul>
+        </div>
+    </div>
+
+</body>
+</html>
